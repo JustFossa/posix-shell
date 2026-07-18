@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -Werror -Wextra -Wall -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -Iinclude -g
 
-SRCS = src/main.c src/parser.c src/executor.c
+SRCS = src/main.c src/parser.c src/executor.c src/signals.c
 OBJS = $(SRCS:.c=.o)
 TARGET = shell
 

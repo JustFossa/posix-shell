@@ -1,6 +1,7 @@
 #include "parser.h"
 #include <stdio.h>
 #include "executor.h"
+#include "signals.h"
 #include <sys/types.h>
 
 int main()
@@ -8,6 +9,8 @@ int main()
     char *line_buffer = NULL;
     size_t line_size = 0;
     ssize_t nread;
+
+    setup_signals();
 
     while (1)
     {
